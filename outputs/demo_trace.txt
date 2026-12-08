@@ -1,0 +1,75 @@
+
+>>> Loaded 51 tasks from the CSV file
+
+>>> DISPLAY - top 5 tasks by priority score
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+ 35  Gym session                    Health     High     Pending     2026-12-01   35    0 !
+ 49  Submit capstone repository     Assignment High     In Progress 2026-12-06  120    0 !
+ 42  Python functions assignment    Assignment High     In Progress 2026-12-07  120    0
+ 22  Draw app wireframes            Project    Medium   Pending     2026-11-08  230    0 !
+ 51  Pay hostel fee                 Other      Medium   Pending     2026-12-05   20    0 !
+
+  5 task(s).   '!' = overdue
+
+>>> ADD - valid task
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+ 52  Write project report           Project    High     Pending     2026-12-10   90    0
+
+  1 task(s).   '!' = overdue
+
+>>> ADD - invalid inputs (each must be rejected with a clear message)
+  empty title: rejected -> Title is required.
+  unknown category: rejected -> Category must be one of: Study, Assignment, Project, Personal, Health, Other.
+  impossible date: rejected -> Due date '2026-02-30' is not a valid date (use YYYY-MM-DD).
+  due before created: rejected -> Due date cannot be earlier than the created date.
+  estimate = 'abc': rejected -> Estimated time must be a whole number of minutes.
+  estimate below minimum (4): rejected -> Estimated time must be between 5 and 1440 minutes.
+
+>>> UPDATE - change priority and status of the new task
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+ 52  Write project report           Project    Medium   In Progress 2026-12-10   90    0
+
+  1 task(s).   '!' = overdue
+
+>>> COMPLETE - mark it completed with 100 actual minutes
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+ 52  Write project report           Project    Medium   Completed   2026-12-10   90  100
+
+  1 task(s).   '!' = overdue
+  completed_date automatically set to 2026-12-07
+
+>>> SEARCH - keyword 'lab' AND category 'Assignment'
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+  3  Finish HTML form lab           Assignment Medium   Completed   2026-10-15  115  175
+  7  Lab 5 responsive page          Assignment High     Completed   2026-10-26  125  100
+  9  Write Lab 2 shell scripts      Assignment Low      Completed   2026-10-29  110  105
+ 16  Physics lab write-up           Assignment High     Completed   2026-10-29  240  320
+ 34  Submit Lab 1 flowcharts        Assignment Medium   Completed   2026-11-21  155  155
+
+  5 task(s).   '!' = overdue
+
+>>> SEARCH - overdue High-priority tasks
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+ 35  Gym session                    Health     High     Pending     2026-12-01   35    0 !
+ 49  Submit capstone repository     Assignment High     In Progress 2026-12-06  120    0 !
+
+  2 task(s).   '!' = overdue
+
+>>> DELETE - remove the new task, then try to delete it again
+  deleted task #52
+  second delete rejected -> No task found with ID 52.
+
+>>> PERSISTENCE - reload the file and count the records
+  records after reload: 51 (original was 51)
+
+>>> STORAGE ERRORS - corrupt file and missing columns
+  missing columns -> Data file is missing columns: description, category, priority, status, created_date, due_date, completed_date, estimated_minutes, actual_minutes
+  one bad row among good ones -> loaded 51 tasks, warning: Line 53 skipped: A completed task needs a completed date.
+
+Demo finished - no crash, every error handled.

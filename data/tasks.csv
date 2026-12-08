@@ -1,0 +1,53 @@
+task_id,title,description,category,priority,status,created_date,due_date,completed_date,estimated_minutes,actual_minutes
+1,CSS Grid worksheet,Assignment task for the week of 12 Oct,Assignment,Low,Completed,2026-10-16,2026-10-24,2026-10-25,160,170
+2,Learn Git branching,Study task for the week of 12 Oct,Study,High,Completed,2026-10-13,2026-10-18,2026-10-18,90,125
+3,Finish HTML form lab,Assignment task for the week of 12 Oct,Assignment,Medium,Completed,2026-10-12,2026-10-15,2026-10-14,115,175
+4,Python functions assignment,Assignment task for the week of 12 Oct,Assignment,Medium,Completed,2026-10-12,2026-10-19,2026-10-21,145,205
+5,Practice SQL queries,Study task for the week of 12 Oct,Study,Medium,Completed,2026-10-12,2026-10-18,2026-10-21,55,55
+6,Build portfolio page,Project task for the week of 12 Oct,Project,Medium,Completed,2026-10-15,2026-10-21,2026-10-22,230,240
+7,Lab 5 responsive page,Assignment task for the week of 19 Oct,Assignment,High,Completed,2026-10-20,2026-10-26,2026-10-27,125,100
+8,Binary conversion sheet,Assignment task for the week of 19 Oct,Assignment,Low,Completed,2026-10-23,2026-10-29,2026-10-31,220,215
+9,Write Lab 2 shell scripts,Assignment task for the week of 19 Oct,Assignment,Low,Completed,2026-10-21,2026-10-29,2026-10-28,110,105
+10,Practice Linux commands,Study task for the week of 19 Oct,Study,High,Completed,2026-10-22,2026-10-26,2026-10-28,45,50
+11,Fix CSS layout bugs,Project task for the week of 19 Oct,Project,Medium,Completed,2026-10-20,2026-10-22,2026-10-23,295,320
+12,Create GitHub repo,Project task for the week of 26 Oct,Project,High,Completed,2026-10-26,2026-10-31,2026-10-29,185,190
+13,Solve lists exercises,Study task for the week of 26 Oct,Study,Medium,Completed,2026-10-26,2026-10-30,2026-10-28,100,150
+14,Deploy GitHub Pages,Project task for the week of 26 Oct,Project,Low,Completed,2026-10-27,2026-11-02,2026-10-31,235,345
+15,Book train ticket,Other task for the week of 26 Oct,Other,Medium,Completed,2026-10-29,2026-11-07,2026-11-10,15,15
+16,Physics lab write-up,Assignment task for the week of 26 Oct,Assignment,High,Completed,2026-10-27,2026-10-29,2026-10-28,240,320
+17,Cycling,Health task for the week of 26 Oct,Health,Low,Completed,2026-10-30,2026-11-05,2026-11-05,60,70
+18,Yoga class,Health task for the week of 26 Oct,Health,Medium,Completed,2026-10-28,2026-11-02,2026-11-05,60,55
+19,Sleep before 11 pm,Health task for the week of 02 Nov,Health,High,Completed,2026-11-05,2026-11-10,2026-11-08,45,70
+20,Clean the room,Personal task for the week of 02 Nov,Personal,High,Completed,2026-11-05,2026-11-11,2026-11-14,45,70
+21,Attend workshop,Other task for the week of 02 Nov,Other,High,Completed,2026-11-04,2026-11-07,2026-11-07,20,20
+22,Draw app wireframes,Project task for the week of 02 Nov,Project,Medium,Pending,2026-11-06,2026-11-08,,230,0
+23,Morning walk,Health task for the week of 02 Nov,Health,Low,Completed,2026-11-02,2026-11-10,2026-11-09,60,65
+24,Add navbar to site,Project task for the week of 02 Nov,Project,Medium,Completed,2026-11-02,2026-11-10,2026-11-09,145,230
+25,Revise Python loops,Study task for the week of 09 Nov,Study,Medium,Completed,2026-11-12,2026-11-16,2026-11-16,120,105
+26,Design tracker data fields,Project task for the week of 09 Nov,Project,Low,Completed,2026-11-09,2026-11-11,2026-11-10,150,170
+27,Meal prep,Health task for the week of 09 Nov,Health,High,Completed,2026-11-10,2026-11-12,2026-11-14,40,40
+28,Write project README,Project task for the week of 09 Nov,Project,Low,In Progress,2026-11-10,2026-11-12,,230,0
+29,Write project README,Project task for the week of 09 Nov,Project,Low,Completed,2026-11-10,2026-11-12,2026-11-13,165,210
+30,Design tracker data fields,Project task for the week of 16 Nov,Project,Low,Pending,2026-11-18,2026-11-27,,150,0
+31,Revise physics Unit 1,Study task for the week of 16 Nov,Study,Low,Completed,2026-11-18,2026-11-20,2026-11-18,115,130
+32,Create GitHub repo,Project task for the week of 16 Nov,Project,Medium,Completed,2026-11-20,2026-11-25,2026-11-26,260,305
+33,Read HTML/CSS notes,Study task for the week of 16 Nov,Study,Low,Completed,2026-11-20,2026-11-26,2026-11-25,75,85
+34,Submit Lab 1 flowcharts,Assignment task for the week of 16 Nov,Assignment,Medium,Completed,2026-11-18,2026-11-21,2026-11-24,155,155
+35,Gym session,Health task for the week of 23 Nov,Health,High,Pending,2026-11-24,2026-12-01,,35,0
+36,Plan weekly budget,Personal task for the week of 23 Nov,Personal,Low,Pending,2026-11-23,2026-12-01,,30,0
+37,Review UI/UX notes,Study task for the week of 23 Nov,Study,Medium,Completed,2026-11-26,2026-12-04,2026-12-02,75,100
+38,Solve lists exercises,Study task for the week of 23 Nov,Study,Low,Completed,2026-11-23,2026-11-28,2026-11-28,60,45
+39,Buy stationery,Personal task for the week of 23 Nov,Personal,Low,Completed,2026-11-25,2026-11-29,2026-12-01,40,60
+40,Write LinkedIn post,Personal task for the week of 30 Nov,Personal,High,Completed,2026-11-30,2026-12-06,2026-12-04,30,30
+41,Practice Linux commands,Study task for the week of 30 Nov,Study,High,Completed,2026-11-30,2026-12-06,2026-12-04,80,90
+42,Python functions assignment,Assignment task for the week of 30 Nov,Assignment,High,In Progress,2026-12-01,2026-12-07,,120,0
+43,CSS Grid worksheet,Assignment task for the week of 30 Nov,Assignment,Medium,Completed,2026-12-01,2026-12-07,2026-12-07,195,280
+44,Pay hostel fee,Other task for the week of 30 Nov,Other,High,Completed,2026-11-30,2026-12-02,2026-12-01,35,40
+45,Read HTML/CSS notes,Study task for the week of 30 Nov,Study,Medium,Completed,2026-12-03,2026-12-06,2026-12-07,110,160
+46,Binary conversion sheet,Assignment task for the week of 30 Nov,Assignment,Medium,Completed,2026-12-04,2026-12-10,2026-12-07,125,170
+47,Finish tracker project,Current week task,Project,High,In Progress,2026-12-01,2026-12-12,,240,0
+48,Revise for end-semester exams,Current week task,Study,High,Pending,2026-12-01,2026-12-10,,180,0
+49,Submit capstone repository,Current week task,Assignment,High,In Progress,2026-12-01,2026-12-06,,120,0
+50,Morning walk,Current week task,Health,Low,Pending,2026-12-01,2026-12-09,,30,0
+51,Pay hostel fee,Current week task,Other,Medium,Pending,2026-12-01,2026-12-05,,20,0
+52,hello,,Study,Low,Pending,2026-12-07,2026-12-07,,20,0

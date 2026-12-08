@@ -1,0 +1,5 @@
+saved charts/1_weekly_trend.png
+saved charts/2_category_completion.png
+saved charts/3_priority_status.png
+saved charts/4_estimate_vs_actual.png
+saved charts/5_weekday_productivity.png

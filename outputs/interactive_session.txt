@@ -1,0 +1,116 @@
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+  1. Add task                 6. Delete task
+  2. View all tasks           7. Productivity summary
+  3. Search / filter tasks    8. Generate charts
+  4. Update task              9. Export backup (JSON)
+  5. Mark task complete       0. Exit
+======================================================================
+Choose an option (0-9): 1
+
+-- Add a new task --
+Title: 
+  ! Title is required.
+Title: Study DSA basics
+Description (optional): Practice arrays
+Category (Study/Assignment/Project/Personal/Health/Other): Fun
+  ! Category must be one of: Study, Assignment, Project, Personal, Health, Other.
+Category (Study/Assignment/Project/Personal/Health/Other): Study
+Priority (High/Medium/Low) [Medium]: 
+Due date (YYYY-MM-DD): 12-12-2026
+  ! Due date '12-12-2026' is not a valid date (use YYYY-MM-DD).
+Due date (YYYY-MM-DD): 2026-12-12
+Estimated minutes: abc
+  ! Estimated time must be a whole number of minutes.
+Estimated minutes: 45
+  Saved task #52: Study DSA basics
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+  1. Add task                 6. Delete task
+  2. View all tasks           7. Productivity summary
+  3. Search / filter tasks    8. Generate charts
+  4. Update task              9. Export backup (JSON)
+  5. Mark task complete       0. Exit
+======================================================================
+Choose an option (0-9): 3
+
+-- Search / filter (press Enter to skip a filter) --
+Keyword in title/description: python
+Category (Study/Assignment/Project/Personal/Health/Other): 
+Priority (High/Medium/Low): 
+Status (Pending/In Progress/Completed): 
+Only overdue tasks? (y/N): n
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+ 42  Python functions assignment    Assignment High     In Progress 2026-12-07  120    0
+  4  Python functions assignment    Assignment Medium   Completed   2026-10-19  145  205
+ 25  Revise Python loops            Study      Medium   Completed   2026-11-16  120  105
+
+  3 task(s).   '!' = overdue
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+  1. Add task                 6. Delete task
+  2. View all tasks           7. Productivity summary
+  3. Search / filter tasks    8. Generate charts
+  4. Update task              9. Export backup (JSON)
+  5. Mark task complete       0. Exit
+======================================================================
+Choose an option (0-9): 5
+
+-- Mark a task complete --
+Task ID: 999
+  ! No task found with ID 999.
+  Try again? (Y/n): n
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+  1. Add task                 6. Delete task
+  2. View all tasks           7. Productivity summary
+  3. Search / filter tasks    8. Generate charts
+  4. Update task              9. Export backup (JSON)
+  5. Mark task complete       0. Exit
+======================================================================
+Choose an option (0-9): 5
+
+-- Mark a task complete --
+Task ID: 52
+Actual minutes spent [0]: 50
+  Task #52 marked completed on 2026-12-07.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+  1. Add task                 6. Delete task
+  2. View all tasks           7. Productivity summary
+  3. Search / filter tasks    8. Generate charts
+  4. Update task              9. Export backup (JSON)
+  5. Mark task complete       0. Exit
+======================================================================
+Choose an option (0-9): 6
+
+-- Delete a task --
+Task ID: 52
+ ID  Title                          Category   Priority Status      Due         Est  Act
+----------------------------------------------------------------------------------------
+ 52  Study DSA basics               Study      Medium   Completed   2026-12-12   45   50
+
+  1 task(s).   '!' = overdue
+  Delete this task permanently? (y/N): n
+  Cancelled - nothing was deleted.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+  1. Add task                 6. Delete task
+  2. View all tasks           7. Productivity summary
+  3. Search / filter tasks    8. Generate charts
+  4. Update task              9. Export backup (JSON)
+  5. Mark task complete       0. Exit
+======================================================================
+Choose an option (0-9): x
+  ! Please enter a number from 0 to 9.
+
+==================== TASK & PRODUCTIVITY TRACKER ====================
+  1. Add task                 6. Delete task
+  2. View all tasks           7. Productivity summary
+  3. Search / filter tasks    8. Generate charts
+  4. Update task              9. Export backup (JSON)
+  5. Mark task complete       0. Exit
+======================================================================
+Choose an option (0-9): 0
+Goodbye! All changes are already saved.

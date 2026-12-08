@@ -1,0 +1,47 @@
+test_category_and_weekly_tables (test_tracker.TestAnalysis.test_category_and_weekly_tables) ... ok
+test_empty_data_raises_analysis_error (test_tracker.TestAnalysis.test_empty_data_raises_analysis_error) ... ok
+test_missing_file_raises_storage_error (test_tracker.TestAnalysis.test_missing_file_raises_storage_error) ... ok
+test_no_completed_tasks_does_not_crash (test_tracker.TestAnalysis.test_no_completed_tasks_does_not_crash) ... ok
+test_single_completed_task_does_not_crash (test_tracker.TestAnalysis.test_single_completed_task_does_not_crash) ... ok
+test_summary_numbers (test_tracker.TestAnalysis.test_summary_numbers) ... ok
+test_add_valid_task_saves_to_file (test_tracker.TestManager.test_add_valid_task_saves_to_file) ... ok
+test_complete_sets_date_and_minutes (test_tracker.TestManager.test_complete_sets_date_and_minutes) ... ok
+test_complete_with_invalid_minutes (test_tracker.TestManager.test_complete_with_invalid_minutes) ... ok
+test_delete_then_not_found (test_tracker.TestManager.test_delete_then_not_found) ... ok
+test_due_date_before_created_rejected (test_tracker.TestManager.test_due_date_before_created_rejected) ... ok
+test_due_date_same_day_is_allowed (test_tracker.TestManager.test_due_date_same_day_is_allowed) ... ok
+test_ids_increase_and_are_not_reused_after_delete_of_older (test_tracker.TestManager.test_ids_increase_and_are_not_reused_after_delete_of_older) ... ok
+test_invalid_add_leaves_data_unchanged (test_tracker.TestManager.test_invalid_add_leaves_data_unchanged) ... ok
+test_non_numeric_id_rejected (test_tracker.TestManager.test_non_numeric_id_rejected) ... ok
+test_priority_score_and_overdue (test_tracker.TestManager.test_priority_score_and_overdue) ... ok
+test_reopen_clears_completed_date (test_tracker.TestManager.test_reopen_clears_completed_date) ... ok
+test_search_bad_filter_rejected (test_tracker.TestManager.test_search_bad_filter_rejected) ... ok
+test_search_filters (test_tracker.TestManager.test_search_filters) ... ok
+test_update_changes_fields (test_tracker.TestManager.test_update_changes_fields) ... ok
+test_update_invalid_value_rejected_and_original_kept (test_tracker.TestManager.test_update_invalid_value_rejected_and_original_kept) ... ok
+test_update_missing_task (test_tracker.TestManager.test_update_missing_task) ... ok
+test_bad_rows_are_skipped_with_warning (test_tracker.TestStorage.test_bad_rows_are_skipped_with_warning) ... ok
+test_empty_file_gives_no_tasks (test_tracker.TestStorage.test_empty_file_gives_no_tasks) ... ok
+test_json_export (test_tracker.TestStorage.test_json_export) ... ok
+test_missing_columns_raise_storage_error (test_tracker.TestStorage.test_missing_columns_raise_storage_error) ... ok
+test_missing_file_gives_empty_list (test_tracker.TestStorage.test_missing_file_gives_empty_list) ... ok
+test_non_utf8_file_raises_storage_error (test_tracker.TestStorage.test_non_utf8_file_raises_storage_error) ... ok
+test_round_trip_keeps_commas_and_quotes (test_tracker.TestStorage.test_round_trip_keeps_commas_and_quotes) ... ok
+test_unwritable_location_raises_storage_error (test_tracker.TestStorage.test_unwritable_location_raises_storage_error) ... ok
+test_bad_date_format_rejected (test_tracker.TestValidators.test_bad_date_format_rejected) ... ok
+test_choice_is_case_insensitive (test_tracker.TestValidators.test_choice_is_case_insensitive) ... ok
+test_description_length_boundary (test_tracker.TestValidators.test_description_length_boundary) ... ok
+test_empty_title_rejected (test_tracker.TestValidators.test_empty_title_rejected) ... ok
+test_leap_day (test_tracker.TestValidators.test_leap_day) ... ok
+test_minutes_boundaries (test_tracker.TestValidators.test_minutes_boundaries) ... ok
+test_non_numeric_minutes_rejected (test_tracker.TestValidators.test_non_numeric_minutes_rejected) ... ok
+test_none_title_rejected (test_tracker.TestValidators.test_none_title_rejected) ... ok
+test_title_length_boundaries (test_tracker.TestValidators.test_title_length_boundaries) ... ok
+test_unknown_category_rejected (test_tracker.TestValidators.test_unknown_category_rejected) ... ok
+test_valid_title_is_trimmed (test_tracker.TestValidators.test_valid_title_is_trimmed) ... ok
+test_year_boundaries (test_tracker.TestValidators.test_year_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.090s
+
+OK
